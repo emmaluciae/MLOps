@@ -1,0 +1,17 @@
+
+version: 2
+
+sources:
+  - name: retail_data
+    description: >
+      Cleaned retail transactions generated from the UCI
+      Online Retail Excel dataset by the Python reporting notebook.
+      Cleaning includes duplicate removal, exclusion of cancelled
+      invoices and nonpositive transactions, and creation of
+      revenue and date features.
+    schema: main
+    tables:
+      - name: retail_sales_clean
+        description: >
+          Cleaned retail transactions loaded from
+          reporting_data/processed/retail_sales_clean.csv.

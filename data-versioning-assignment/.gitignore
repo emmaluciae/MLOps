@@ -1,1 +1,10 @@
 /data
+
+# dbt generated files
+**/target/
+**/logs/
+**/.dbt.log
+**/dev.duckdb
+
+# Generated cleaned retail dataset
+/reporting_data/processed/retail_sales_clean.csv
