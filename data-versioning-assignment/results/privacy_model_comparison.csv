@@ -1,0 +1,3 @@
+Model,MAE,RMSE,R2,Epsilon
+Non-Private Neural Network,111.27010019973737,144.7236168623421,0.7307243400703498,Not applicable
+Differentially Private Neural Network,113.03191758917905,147.61743255735703,0.7198480957974909,15.933 (conservative)

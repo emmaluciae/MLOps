@@ -1,0 +1,2 @@
+dataset_version,model,train_rows,test_rows,MAE,RMSE,R2
+v1,Ridge Regression,68152,17039,25533.075128525586,2627063.985185556,-416.82599903510516
