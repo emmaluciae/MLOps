@@ -1,0 +1,33 @@
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Feast generated databases
+registry.db
+online_store.db
+
+# MLflow databases and artifacts
+mlflow.db
+mlflow.db-*
+mlruns/
+mlartifacts/
+
+# CodeCarbon intermediate files
+carbon_*.csv
+codecarbon_test.csv
+emissions.csv
+
+# Original and duplicate datasets
+data/athletes.csv
+data/athletes.csv.zip
+data/v2_train.csv
+data/v2_test.csv
+
+# Local temporary files
+*.log
+.DS_Store
+Thumbs.db

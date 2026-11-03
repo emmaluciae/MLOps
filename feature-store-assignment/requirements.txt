@@ -1,0 +1,12 @@
+feast==0.67.0
+mlflow==3.17.2
+scikit-learn
+pandas
+numpy
+pyarrow
+matplotlib
+seaborn
+codecarbon
+jupyter
+ipykernel
+skops
