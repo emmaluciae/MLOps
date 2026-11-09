@@ -1,0 +1,10 @@
+flaml[automl]==2.8.0
+h2o==3.46.0.12
+mlflow==3.17.2
+scikit-learn==1.9.1
+lightgbm
+pandas
+numpy
+matplotlib
+jupyter
+ipykernel

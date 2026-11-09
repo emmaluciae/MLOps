@@ -1,0 +1,33 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+*.key
+
+# H2O temporary files
+h2o_logs/
+h2o_temp/
+h2o_ice/
+*.out
+*.err
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# VS Code local settings
+.vscode/
+
+# Keep notebooks, experiment logs, and CSV results
+# These are intentionally tracked for the assignment

@@ -1,0 +1,3 @@
+model,validation_rmse,validation_mae,validation_r2,training_time_sec
+Ridge Regression (Part A),147.11994240133515,113.50681982433053,0.719884115857885,0.07501209992915392
+FLAML LightGBM,138.65695158626198,,,
