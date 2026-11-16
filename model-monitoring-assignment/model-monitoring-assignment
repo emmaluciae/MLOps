@@ -1,0 +1,33 @@
+# Cancer Death Rate Prediction and Model Monitoring
+
+## Overview
+This project develops a Random Forest regression model to predict cancer death rates and uses Evidently AI to monitor simulated data drift.
+
+## Methodology
+- Dataset: Cancer Regression Dataset (3,047 observations)
+- Train/test split: 80/20
+- Model: Random Forest Regressor
+- Missing value handling: Median imputation
+- Monitoring: Evidently AI 0.7.23
+
+## Experiments
+Three scenarios were evaluated:
+
+1. **Scenario A:** Median income decreased by 40,000.
+2. **Scenario A+B:** Median income decreased by 40,000 and poverty percentage increased by 20 points.
+3. **Scenario A+B+C:** Both previous changes plus average household size increased by 2.
+
+## Results
+
+| Scenario | MAE | RMSE | R² | Drifted Columns |
+|---|---:|---:|---:|---:|
+| Baseline | 14.0747 | 19.1222 | 0.5531 | 0 |
+| A | 16.4439 | 21.3396 | 0.4435 | 2 |
+| A+B | 17.8755 | 22.7738 | 0.3662 | 3 |
+| A+B+C | 17.3039 | 22.3071 | 0.3919 | 4 |
+
+## Key Findings
+Evidently AI successfully detected drift in the modified input features and model predictions. Although the number of drifted columns increased across scenarios, model performance did not consistently worsen.
+
+## Technologies
+Python, Pandas, NumPy, Scikit-learn, Evidently AI, Jupyter Notebook.
