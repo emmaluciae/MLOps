@@ -1,4 +1,4 @@
-# CrossFit Athlete Performance Prediction — MLOps Feature Store Assignment
+# CrossFit Athlete Performance Prediction - MLOps Feature Store Assignment
 
 ## Project Overview
 
